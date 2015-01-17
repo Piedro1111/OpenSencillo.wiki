@@ -8,4 +8,4 @@
 * Example writers
 
 ***
-> Help with programming OpenSencillo PHP Framework. _We are looking for you!_
+Help with programming OpenSencillo PHP Framework. _We are looking for you!_
