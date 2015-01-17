@@ -1,3 +1,3 @@
 #Welcome to the OpenSencillo wiki!
 ==================================
-## No information in wiki
+> Help with programming OpenSencillo PHP Framework. _We are looking for you!_
