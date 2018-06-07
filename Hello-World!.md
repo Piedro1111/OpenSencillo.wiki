@@ -2,7 +2,8 @@
 2. Delete all in yourcode.php
 3. Write simple code:
 
-`<?php
+`
+<?php
   $seo = new headerSeo;//open HTML tag
   $seo->encode();
   $seo->title($core->coreSencillo->info["FWK"]." - Hello World page");
@@ -20,4 +21,5 @@
       echo '<body>Hello World</body>';//simple template
   }
   echo '</html>';//close HTML tag
-?>`
+?>
+`
