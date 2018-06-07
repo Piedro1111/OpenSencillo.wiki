@@ -7,7 +7,7 @@
 > `$seo->encode();`
 > `$seo->title($core->coreSencillo->info["FWK"]." - Hello World page");`
 > `$seo->owner("My name");`
-> ``
+
 > `//basic pagination subsystem`
 > `switch(PAGE)`
 > `{`
