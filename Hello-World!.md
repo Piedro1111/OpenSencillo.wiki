@@ -2,9 +2,8 @@
 2. Delete all in yourcode.php
 3. Write simple code:
 
-`
-<?php
-  $seo = new headerSeo;//open HTML tag
+``<?php
+````$seo = new headerSeo;//open HTML tag
   $seo->encode();
   $seo->title($core->coreSencillo->info["FWK"]." - Hello World page");
   $seo->owner("My name");
